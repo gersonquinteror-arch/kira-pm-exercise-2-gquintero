@@ -1,0 +1,1 @@
+{"message": "Invalid input data", "data": [{"type": "uuid_version", "loc": "body.client_id", "msg": "UUID version 4 expected"}]}

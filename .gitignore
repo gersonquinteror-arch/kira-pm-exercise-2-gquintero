@@ -1,0 +1,16 @@
+# Credentials — never commit
+.env
+.token
+.user_id
+.ind_user_id
+
+# OS / editor noise
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+
+# The Kira API docx is the source artifact provided by Kira — keep, but flag if it grows
+# (uncomment to ignore):
+# Kira API - Documentation.docx

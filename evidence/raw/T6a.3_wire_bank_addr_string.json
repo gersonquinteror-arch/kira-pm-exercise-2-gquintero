@@ -1,0 +1,1 @@
+{"error":"Invalid request data","details":[{"path":"account.bank_address","message":"Expected object, received string","code":"invalid_type"}]}

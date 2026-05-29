@@ -1,0 +1,10 @@
+{
+  "_redaction_note": "The original response contained a real (now expired) sandbox JWT of 863 chars. Redacted before publication. The JWT issuer leaked AWS Cognito region (us-west-2) and tenant name (balam-dev) — this finding remains documented in the secondary findings (F7) and the OpenID-style payload below was the source of the leak.",
+  "_decoded_jwt_payload_hint": "iss: https://cognito-idp.us-west-2.amazonaws.com/us-west-2_kp8Mvtr Jf | scope: balam-server-dev/allAccess | token_use: access",
+  "message": "Auth token",
+  "data": {
+    "access_token": "[REDACTED — original 863-char JWT, expired sandbox token]",
+    "expires_in": 3600,
+    "token_type": "Bearer"
+  }
+}

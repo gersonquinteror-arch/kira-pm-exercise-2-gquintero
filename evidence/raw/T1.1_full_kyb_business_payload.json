@@ -1,0 +1,92 @@
+{
+  "type": "business",
+  "business_legal_name": "Kira PM Test Corp",
+  "doing_business_as": "KPMT",
+  "email": "ops@kpmt-test.example.com",
+  "phone": "+12025551234",
+  "business_type": "corporation",
+  "business_description": "Sandbox test business for Kira PM Exercise 2",
+  "business_industry": ["data_processing_hosting_related_services"],
+  "business_website": "https://kpmt-test.example.com",
+  "formation_date": "2018-03-15",
+  "formation_state": "DE",
+  "formation_country": "USA",
+  "address_street": "100 Market Street",
+  "address_street_2": "Suite 500",
+  "address_city": "San Francisco",
+  "address_state": "CA",
+  "address_zip_code": "94105",
+  "address_country": "USA",
+  "ein": "12-3456789",
+  "representative_first_name": "Robert",
+  "representative_last_name": "Smith",
+  "representative_title": "CEO",
+  "representative_birth_date": "1975-08-22",
+  "representative_ssn": "987-65-4321",
+  "pep_status": false,
+  "source_of_funds": "sales_of_goods_and_services",
+  "account_purpose": "receive_payments_for_goods_and_services",
+  "expected_monthly_payments": "50000_plus",
+  "has_material_intermediary_ownership": false,
+  "identifying_information": [
+    {
+      "type": "ein",
+      "issuing_country": "USA",
+      "number": "12-3456789"
+    },
+    {
+      "type": "business_formation",
+      "issuing_country": "USA",
+      "description": "Certificate of Incorporation",
+      "documents": [
+        {"type": "file_business_formation", "file": "data:application/pdf;base64,JVBERi0xLjQKJeLjz9MKMyAwIG9iaiA8PCAvTGVuZ3RoIDQyID4+IHN0cmVhbQowLjU3IHcKMC4wIDAuMCAwLjAgcmcKMjAgMjAgMjAgMjAgcmUgUwplbmRzdHJlYW0KZW5kb2JqCjEgMCBvYmogPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvUmVzb3VyY2VzIDw8ID4+IC9NZWRpYUJveCBbMCAwIDIwMCAyMDBdIC9Db250ZW50cyAzIDAgUiA+PiBlbmRvYmoKMiAwIG9iaiA8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzEgMCBSXSAvQ291bnQgMSA+PiBlbmRvYmoKNCAwIG9iaiA8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4gZW5kb2JqCnRyYWlsZXIgPDwgL1Jvb3QgNCAwIFIgL1NpemUgNSA+PgolJUVPRgo="}
+      ]
+    },
+    {
+      "type": "proof_of_address",
+      "issuing_country": "USA",
+      "description": "Business utility bill",
+      "documents": [
+        {"type": "file_proof_of_address", "file": "data:application/pdf;base64,JVBERi0xLjQKJeLjz9MKMyAwIG9iaiA8PCAvTGVuZ3RoIDQyID4+IHN0cmVhbQowLjU3IHcKMC4wIDAuMCAwLjAgcmcKMjAgMjAgMjAgMjAgcmUgUwplbmRzdHJlYW0KZW5kb2JqCjEgMCBvYmogPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvUmVzb3VyY2VzIDw8ID4+IC9NZWRpYUJveCBbMCAwIDIwMCAyMDBdIC9Db250ZW50cyAzIDAgUiA+PiBlbmRvYmoKMiAwIG9iaiA8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzEgMCBSXSAvQ291bnQgMSA+PiBlbmRvYmoKNCAwIG9iaiA8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4gZW5kb2JqCnRyYWlsZXIgPDwgL1Jvb3QgNCAwIFIgL1NpemUgNSA+PgolJUVPRgo="}
+      ]
+    },
+    {
+      "type": "source_of_wealth",
+      "issuing_country": "USA",
+      "description": "Source of wealth - last fiscal year revenue statement",
+      "documents": [
+        {"type": "file_source_of_wealth", "file": "data:application/pdf;base64,JVBERi0xLjQKJeLjz9MKMyAwIG9iaiA8PCAvTGVuZ3RoIDQyID4+IHN0cmVhbQowLjU3IHcKMC4wIDAuMCAwLjAgcmcKMjAgMjAgMjAgMjAgcmUgUwplbmRzdHJlYW0KZW5kb2JqCjEgMCBvYmogPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvUmVzb3VyY2VzIDw8ID4+IC9NZWRpYUJveCBbMCAwIDIwMCAyMDBdIC9Db250ZW50cyAzIDAgUiA+PiBlbmRvYmoKMiAwIG9iaiA8PCAvVHlwZSAvUGFnZXMgL0tpZHMgWzEgMCBSXSAvQ291bnQgMSA+PiBlbmRvYmoKNCAwIG9iaiA8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4gZW5kb2JqCnRyYWlsZXIgPDwgL1Jvb3QgNCAwIFIgL1NpemUgNSA+PgolJUVPRgo="}
+      ]
+    }
+  ],
+  "associated_persons": [
+    {
+      "first_name": "Robert",
+      "last_name": "Smith",
+      "email": "robert@kpmt-test.example.com",
+      "birth_date": "1975-08-22",
+      "nationality": "USA",
+      "has_ownership": true,
+      "ownership_percentage": 60,
+      "has_control": true,
+      "is_signer": true,
+      "title": "CEO",
+      "ssn": "987-65-4321",
+      "address_street": "456 Oak Avenue",
+      "address_city": "Palo Alto",
+      "address_state": "CA",
+      "address_zip_code": "94301",
+      "address_country": "USA",
+      "identifying_information": [
+        {
+          "type": "passport",
+          "issuing_country": "USA",
+          "number": "123456789",
+          "documents": [
+            {"type": "front", "file": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAARCAABAAEDASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAACf/EABQBAQAAAAAAAAAAAAAAAAAAAAj/2gAMAwEAAhADEAAAAT8AAAA//8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABBQI//8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAwEBPwE//8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAgEBPwE//8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQAGPwI//8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPyE//9oADAMBAAIAAwAAABCQ/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAwEBPxA//8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAgEBPxA//8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA//9k="}
+          ]
+        }
+      ]
+    }
+  ]
+}

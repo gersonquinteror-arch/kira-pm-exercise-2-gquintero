@@ -1,0 +1,1 @@
+{"statusCode":400,"error":"Bad Request","message":"User must be in VERIFIED status to create a virtual account. Current status: REVIEW","timestamp":"2026-05-29T03:51:53.677Z"}

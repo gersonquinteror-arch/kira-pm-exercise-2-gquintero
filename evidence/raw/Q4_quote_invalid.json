@@ -1,0 +1,1 @@
+{"code":"validation_error","message":"Invalid request body","details":[{"received":"XYZ","code":"invalid_enum_value","options":["WIRE","SWIFT","WALLET","ACH","INSTANT_PAY"],"path":["account_type"],"message":"account_type must be WIRE, SWIFT, WALLET, ACH, or INSTANT_PAY"}]}

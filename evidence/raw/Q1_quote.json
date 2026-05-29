@@ -1,0 +1,1 @@
+{"code":"validation_error","message":"Invalid request body","details":[{"code":"custom","message":"Either recipient_id or account_type (WIRE, SWIFT, WALLET, ACH, or INSTANT_PAY) is required","path":["recipient_id"]}]}
